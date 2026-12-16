@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://ryhhujhvgehgyyffzxuw.supabase.co; connect-src https://ryhhujhvgehgyyffzxuw.supabase.co; base-uri 'none'; form-action 'self'">
+<meta name="robots" content="noindex">
+<title>Dumbbell tracker</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2314171A'/><path d='M4 14h24v4H4zM7 8h5v16H7zM20 8h5v16h-5z' fill='%23FFD60A'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><strong class="brand">Dumbbell tracker</strong><span id="status" class="small mut"></span><nav id="nav" aria-label="Main"></nav></div></header>
+<main id="main" class="wrap" tabindex="-1"></main>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status"></div>
+<script src="supabase.js"></script>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+<script src="cloud.js"></script>
+<script src="start.js"></script>
+</body>
+</html>
